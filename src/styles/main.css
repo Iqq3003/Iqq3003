@@ -1,0 +1,39 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  background-color: #07050c;
+  background-image: radial-gradient(circle at 50% 35%, #190e2b 0%, #07050c 72%);
+  overflow: hidden;
+  font-family: 'Courier New', Courier, monospace;
+  color: #e2dff0;
+  user-select: none;
+}
+
+#game-shell {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game-container {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+  box-shadow: 0 0 36px rgba(94, 242, 255, 0.12), 0 0 0 2px #2c1a47;
+}
